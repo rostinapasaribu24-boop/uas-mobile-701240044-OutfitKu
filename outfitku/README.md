@@ -4,18 +4,19 @@
 OutfitKu merupakan aplikasi mobile berbasis Flutter yang dirancang untuk membantu pengguna mengelola koleksi pakaian dan merencanakan kombinasi outfit sehari-hari dengan lebih mudah dan praktis.
 
 ## Screenshot Aplikasi OutfitKu
+## Screenshot Aplikasi OutfitKu
 
 ### Tampilan Luar
-![Tampilan Luar](home-outfitku/tampilan%20luar.jpeg)
+![Tampilan Luar](home-outfitku/tampilan-luar.jpeg)
 
 ### Koleksi Pakaian
-![Koleksi Pakaian](home-outfitku/koleksi%20pakaian.jpeg)
+![Koleksi Pakaian](home-outfitku/koleksi-pakaian.jpeg)
 
 ### Tambah Pakaian
-![Tambah Pakaian](home-outfitku/tambah%20pakaian.jpeg)
+![Tambah Pakaian](home-outfitku/tambah-pakaian.jpeg)
 
 ### Outfit Planner
-![Outfit Planner](home-outfitku/outfit%20planner.jpeg)
+![Outfit Planner](home-outfitku/outfit-planner.jpeg)
 
 ## Tujuan
 Membantu pengguna menyimpan data pakaian, mengelola koleksi pakaian, serta merencanakan outfit sesuai kebutuhan.
