@@ -1,17 +1,31 @@
-# outfitku
+# OutfitKu – Aplikasi Pengelolaan Pakaian
 
-A new Flutter project.
+## Deskripsi Aplikasi
+OutfitKu merupakan aplikasi mobile berbasis Flutter yang dirancang untuk membantu pengguna mengelola koleksi pakaian dan merencanakan kombinasi outfit sehari-hari dengan lebih mudah dan praktis.
 
-## Getting Started
+## Tujuan
+Membantu pengguna menyimpan data pakaian, mengelola koleksi pakaian, serta merencanakan outfit sesuai kebutuhan.
 
-This project is a starting point for a Flutter application.
+## Fitur Aplikasi
+- Menambahkan koleksi pakaian.
+- Menampilkan daftar koleksi pakaian.
+- Mengunggah foto pakaian.
+- Mengelola data pakaian.
+- Merencanakan kombinasi outfit.
+- Menyimpan data menggunakan database SQLite.
 
-A few resources to get you started if this is your first Flutter project:
+## Teknologi yang Digunakan
+- Framework: Flutter
+- Bahasa Pemrograman: Dart
+- Database: SQLite
+- State Management: Provider
+- Code Editor: Visual Studio Code
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Pengembang
+**Rostina Br Pasaribu**
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Program Studi Sistem Informasi  
+Universitas Islam Negeri Sultan Thaha Saifuddin Jambi
+
+## Repository
+https://github.com/rostinapasaribu24-boop/uas-mobile-701240044-OutfitKu
